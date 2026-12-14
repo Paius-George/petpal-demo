@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/petpal-demo/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="PetPal: ai grijă de puiul tău Tamagotchi." />
+    <title>PetPal</title>
+    <script>
+      (() => {
+        const saved = localStorage.getItem('petpal-theme');
+        const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      })();
+    </script>
+    <script type="module" crossorigin src="/petpal-demo/assets/index-DNnE9w0a.js"></script>
+    <link rel="stylesheet" crossorigin href="/petpal-demo/assets/index-CmhteoQK.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

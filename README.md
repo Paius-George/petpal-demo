@@ -1,4 +1,4 @@
-[![PetPal · Pe cine adopți azi? Deschide demo-ul video de 46 de secunde](docs/petpal-demo.gif)](https://paius-george.github.io/petpal-demo/PetPal-promo.mp4)
+[![PetPal · Un pui virtual pe ecranul unei jucării retro. Deschide demo-ul video de 46 de secunde.](docs/readme-banner.png)](https://paius-george.github.io/petpal-demo/PetPal-promo.mp4)
 
 <p align="center">
   <a href="#demo-video"><strong>Demo video</strong></a> ·
